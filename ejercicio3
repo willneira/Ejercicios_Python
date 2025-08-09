@@ -1,0 +1,23 @@
+#-- Encontrar el mayor número en una lista
+numeros = [5, 9, 2, 7, 3, 6, 8]
+mayor = max(numeros)
+print("El mayor número es:", mayor)
+
+#  Filtrar números pares de la lista
+N = [5, 9, 2, 7, 3, 6, 8]
+pares = [n for n in N if n % 2 == 0]
+print("Números pares:", pares)
+ 
+ #---Crear una lista de números ingresados por el usuario y mostrar
+ # Entrada del usuario
+entrada = input("Ingresa varios números separados por comas:\n> ")
+lista = [int(n.strip()) for n in entrada.split(",")]
+
+# a) La suma de todos los números
+suma_total = sum(lista)
+print("Suma total:", suma_total)
+
+# b) Números mayores a 10
+mayores = [n for n in lista if n > 10]
+print("Números mayores a 10:", mayores)
+
